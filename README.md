@@ -17,7 +17,7 @@ Sou um desenvolvedor Fullstack em transição com foco em **PHP** e **back-end**
 - 📊 *Analista de Dados* – Beirama  
 - 🌐 *Desenvolvedor* – UNICEF / Nyx Technology
 
-## 📫 Como me encontrar:
+## 📫 Contatos:
 
 - LinkedIn: https://www.linkedin.com/in/lucas-silva-108020190/
 - E-mail: lsilvapg21@gmail.com
