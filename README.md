@@ -1,27 +1,26 @@
 # Olá, eu sou o Lucas 👋
 
-Sou um desenvolvedor Fullstack em transição com foco em **PHP** e **back-end**, com experiência também em análise de dados e automação de processos.
+Desenvolvedor e analista de automação em **Belo Horizonte – MG**, formado em Análise e Desenvolvimento de Sistemas (Wyden). Trabalho com **automação de processos, integração de sistemas e análise de dados**, usando Python, SQL, n8n e Power Automate.
 
 ## 🚀 Sobre mim
 
-- 👨‍💻 Atualmente estou aprofundando meus conhecimentos em **Laravel** e desenvolvimento de APIs RESTful.
-- 📊 Tenho background em análise de dados com **Power BI**, **Python** e **SQL Server**.
-- 🔧 Experiência em integrar sistemas, desenvolver webaplicações e otimizar performance de soluções.
-- 🌱 Estudando: Clean Code, testes automatizados e arquitetura de software.
-- ⚙️ Tecnologias principais:  
-  `PHP`, `Laravel`, `MySQL`, `Python`, `SQL Server`, `Power BI`, `Git`, `AWS`, `Grafana`
+- 🤖 Automação de processos para os setores contábil e fiscal, com **Python**, **Excel**, **Power Automate Desktop** e **n8n**.
+- 🔗 Integração de sistemas, desenvolvimento de aplicações web e APIs.
+- 📊 Análise de dados e dashboards com **Power BI** e **SQL Server**.
+- 🌱 Estudando: Laravel, APIs RESTful, Clean Code, testes automatizados e arquitetura de software.
 
-## 💼 Experiências Relevantes
+## ⚙️ Tecnologias
 
-- 👨‍🔧 *Auxiliar de Sistemas* – Who Anti-Fraud  
-- 📊 *Analista de Dados* – Beirama  
-- 🌐 *Desenvolvedor* – UNICEF / Nyx Technology
+`Python` `SQL` `SQL Server` `MySQL` `PHP` `Laravel` `JavaScript` `Power BI` `n8n` `Power Automate` `Git`
 
-## 📫 Contatos:
+## 💼 Experiência
 
-- LinkedIn: https://www.linkedin.com/in/lucas-silva-108020190/
-- E-mail: lsilvapg21@gmail.com
-- GitHub: (https://github.com/LucasSilva21)
+- **Contaliza** – Automação de processos (Python, Power Automate, n8n)
+- **Beirama** – Analista de Dados
+- **Who Anti-Fraud** – Auxiliar de Sistemas
+- **UNICEF / Nyx Technology** – Desenvolvedor (projeto)
 
----
+## 📫 Contato
 
+LinkedIn: https://www.linkedin.com/in/lucas-silva-108020190/
+E-mail: lsilvapg21@gmail.com
