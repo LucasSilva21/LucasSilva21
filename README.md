@@ -7,7 +7,6 @@ Desenvolvedor e analista de automação em **Belo Horizonte – MG**, formado em
 - 🤖 Automação de processos para os setores contábil e fiscal, com **Python**, **Excel**, **Power Automate Desktop** e **n8n**.
 - 🔗 Integração de sistemas, desenvolvimento de aplicações web e APIs.
 - 📊 Análise de dados e dashboards com **Power BI** e **SQL Server**.
-- 🌱 Estudando: Laravel, APIs RESTful, Clean Code, testes automatizados e arquitetura de software.
 
 ## ⚙️ Tecnologias
 
@@ -17,7 +16,7 @@ Desenvolvedor e analista de automação em **Belo Horizonte – MG**, formado em
 
 - **Contaliza** – Automação de processos (Python, Power Automate, n8n)
 - **Beirama** – Analista de Dados
-- **Who Anti-Fraud** – Auxiliar de Sistemas
+- **Who Anti-Fraud** – Analista de Sistemas
 - **UNICEF / Nyx Technology** – Desenvolvedor (projeto)
 
 ## 📫 Contato
