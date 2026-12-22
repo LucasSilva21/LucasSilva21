@@ -21,5 +21,5 @@ Desenvolvedor e analista de automação em **Belo Horizonte – MG**, formado em
 
 ## 📫 Contato
 
-LinkedIn: https://www.linkedin.com/in/lucas-silva-108020190/
-E-mail: lsilvapg21@gmail.com
+- LinkedIn: https://www.linkedin.com/in/lucas-silva-108020190/
+- E-mail: lsilvapg21@gmail.com
